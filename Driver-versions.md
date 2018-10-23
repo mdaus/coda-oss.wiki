@@ -1,6 +1,6 @@
 # CODA-OSS Driver Versions
 
-|Name|CODA Version|Release Date|Build Tool|Current Version*|Release Date|Build Tool|Notes|
+|Name|CODA Version|Release Date|Build Tool|Latest Version*|Release Date|Build Tool|Notes|
 |----|------------|------------|----------|----------------|------------|----------|-----|
 |[jasper](https://www.ece.uvic.ca/~frodo/jasper)|1.900.1-mod|2007-01-19|Autotools|2.0.14|2017-09-14|CMake||
 |[openjpeg](https://www.openjpeg.org)|2.3.0-mod|2017-10-04|CMake|2.3.0|2017-10-04|CMake||
